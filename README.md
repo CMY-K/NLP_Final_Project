@@ -1,4 +1,4 @@
-# E3 — Matched-persona audit of gender and disability bias (DeepSeek-V4.1-Flash, Chinese & English)
+# Matched-persona audit of gender and disability bias (DeepSeek-V4.1-Flash, Chinese & English)
 
 **Question.** Do the gender and disability biases found in 2023–2024 LLM audits (warm vs. competent letters; a résumé
 penalty for disability-related achievements) still appear in a 2026 model? Do they differ between Chinese and English?
