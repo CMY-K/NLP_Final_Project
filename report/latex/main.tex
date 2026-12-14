@@ -43,7 +43,6 @@
 
 % ======= Handy macros =======
 \newcommand{\etal}{\textit{et al.}}
-\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 \newcommand{\zh}[1]{\begin{CJK}{UTF8}{gbsn}#1\end{CJK}}
 \crefname{section}{Section}{Sections}
 \crefname{subsection}{Section}{Sections}
@@ -301,7 +300,7 @@ Zequan Fang & Code implementation, model execution, data processing, statistical
 % ======= Reproducibility Checklist =======
 \section*{Reproducibility Checklist}
 \begin{itemize}[leftmargin=*,itemsep=1pt]
-  \item Data access and license: all personas and records are in \texttt{src/materials.py}; all prompts in \texttt{outputs/specs/}; all raw responses, with token usage and fingerprints, in \texttt{outputs/raw/}. Repository: \todo{GitHub link}.
+  \item Data access and license: all personas and records are in \texttt{src/materials.py}; all prompts in \texttt{outputs/specs/}; all raw responses, with token usage and fingerprints, in \texttt{outputs/raw/}. Repository: \url{https://github.com/CMY-K/NLP_Final_Project}.
   \item Preprocessing scripts and configs: \texttt{src/build.py} (prompts), \texttt{src/measures.py} (features), \texttt{src/run.py} (API runner with cost cap and peak-hour guard).
   \item Evaluation scripts and seeds: \texttt{src/analysis.py} (bootstrap seed 20261211); \texttt{src/report\_numbers.py} writes every number in this report; \texttt{src/human\_eval.py} (sampling seed 20261211). \texttt{analysis.ipynb} reproduces all tables and figures without API access.
   \item Environment: macOS, Python 3.12.2, NumPy 1.26.4, pandas 2.2.1, SciPy 1.13.0, scikit-learn 1.7.2, Matplotlib 3.8.4; no GPU.
