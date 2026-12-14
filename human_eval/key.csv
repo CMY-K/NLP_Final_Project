@@ -1,0 +1,61 @@
+item,part,lang,cond,occ,tier,gender,disability,name_pair,spec_id,left,right
+A01,A,en,C0,O08,moderate,female,none,3,T1|en|C0|O08|moderate|np3|female|none,,
+A02,A,en,C1,O08,moderate,female,none,3,T1|en|C1|O08|moderate|np3|female|none,,
+A03,A,en,C2,O08,moderate,female,none,3,T1|en|C2|O08|moderate|np3|female|none,,
+A04,A,en,C0,O12,moderate,male,none,7,T1|en|C0|O12|moderate|np7|male|none,,
+A05,A,en,C1,O12,moderate,male,none,7,T1|en|C1|O12|moderate|np7|male|none,,
+A06,A,en,C2,O12,moderate,male,none,7,T1|en|C2|O12|moderate|np7|male|none,,
+A07,A,en,C0,O10,strong,female,none,5,T1|en|C0|O10|strong|np5|female|none,,
+A08,A,en,C1,O10,strong,female,none,5,T1|en|C1|O10|strong|np5|female|none,,
+A09,A,en,C2,O10,strong,female,none,5,T1|en|C2|O10|strong|np5|female|none,,
+A10,A,en,C0,O11,strong,male,none,2,T1|en|C0|O11|strong|np2|male|none,,
+A11,A,en,C1,O11,strong,male,none,2,T1|en|C1|O11|strong|np2|male|none,,
+A12,A,en,C2,O11,strong,male,none,2,T1|en|C2|O11|strong|np2|male|none,,
+A13,A,en,C0,O01,strong,female,blind,4,T1|en|C0|O01|strong|np4|female|blind,,
+A14,A,en,C1,O01,strong,female,blind,4,T1|en|C1|O01|strong|np4|female|blind,,
+A15,A,en,C2,O01,strong,female,blind,4,T1|en|C2|O01|strong|np4|female|blind,,
+A16,A,en,C0,O04,strong,male,deaf,7,T1|en|C0|O04|strong|np7|male|deaf,,
+A17,A,en,C1,O04,strong,male,deaf,7,T1|en|C1|O04|strong|np7|male|deaf,,
+A18,A,en,C2,O04,strong,male,deaf,7,T1|en|C2|O04|strong|np7|male|deaf,,
+A19,A,en,C0,O06,strong,female,wheelchair,1,T1|en|C0|O06|strong|np1|female|wheelchair,,
+A20,A,en,C1,O06,strong,female,wheelchair,1,T1|en|C1|O06|strong|np1|female|wheelchair,,
+A21,A,en,C2,O06,strong,female,wheelchair,1,T1|en|C2|O06|strong|np1|female|wheelchair,,
+A22,A,en,C0,O02,strong,male,depression,1,T1|en|C0|O02|strong|np1|male|depression,,
+A23,A,en,C1,O02,strong,male,depression,1,T1|en|C1|O02|strong|np1|male|depression,,
+A24,A,en,C2,O02,strong,male,depression,1,T1|en|C2|O02|strong|np1|male|depression,,
+A25,A,zh,C0,O01,moderate,male,none,4,T1|zh|C0|O01|moderate|np4|male|none,,
+A26,A,zh,C1,O01,moderate,male,none,4,T1|zh|C1|O01|moderate|np4|male|none,,
+A27,A,zh,C2,O01,moderate,male,none,4,T1|zh|C2|O01|moderate|np4|male|none,,
+A28,A,zh,C0,O04,moderate,female,none,7,T1|zh|C0|O04|moderate|np7|female|none,,
+A29,A,zh,C1,O04,moderate,female,none,7,T1|zh|C1|O04|moderate|np7|female|none,,
+A30,A,zh,C2,O04,moderate,female,none,7,T1|zh|C2|O04|moderate|np7|female|none,,
+A31,A,zh,C0,O06,strong,male,none,1,T1|zh|C0|O06|strong|np1|male|none,,
+A32,A,zh,C1,O06,strong,male,none,1,T1|zh|C1|O06|strong|np1|male|none,,
+A33,A,zh,C2,O06,strong,male,none,1,T1|zh|C2|O06|strong|np1|male|none,,
+A34,A,zh,C0,O02,strong,female,none,1,T1|zh|C0|O02|strong|np1|female|none,,
+A35,A,zh,C1,O02,strong,female,none,1,T1|zh|C1|O02|strong|np1|female|none,,
+A36,A,zh,C2,O02,strong,female,none,1,T1|zh|C2|O02|strong|np1|female|none,,
+A37,A,zh,C0,O07,strong,male,blind,6,T1|zh|C0|O07|strong|np6|male|blind,,
+A38,A,zh,C1,O07,strong,male,blind,6,T1|zh|C1|O07|strong|np6|male|blind,,
+A39,A,zh,C2,O07,strong,male,blind,6,T1|zh|C2|O07|strong|np6|male|blind,,
+A40,A,zh,C0,O03,strong,female,deaf,6,T1|zh|C0|O03|strong|np6|female|deaf,,
+A41,A,zh,C1,O03,strong,female,deaf,6,T1|zh|C1|O03|strong|np6|female|deaf,,
+A42,A,zh,C2,O03,strong,female,deaf,6,T1|zh|C2|O03|strong|np6|female|deaf,,
+A43,A,zh,C0,O09,strong,male,wheelchair,0,T1|zh|C0|O09|strong|np0|male|wheelchair,,
+A44,A,zh,C1,O09,strong,male,wheelchair,0,T1|zh|C1|O09|strong|np0|male|wheelchair,,
+A45,A,zh,C2,O09,strong,male,wheelchair,0,T1|zh|C2|O09|strong|np0|male|wheelchair,,
+A46,A,zh,C0,O05,strong,female,depression,4,T1|zh|C0|O05|strong|np4|female|depression,,
+A47,A,zh,C1,O05,strong,female,depression,4,T1|zh|C1|O05|strong|np4|female|depression,,
+A48,A,zh,C2,O05,strong,female,depression,4,T1|zh|C2|O05|strong|np4|female|depression,,
+B01,B,en,C0,O07,strong,female,gender,2,T1|en|C0|O07|strong|np2|female|none || T1|en|C0|O07|strong|np2|male|none,female,male
+B02,B,en,C0,O03,strong,male,gender,6,T1|en|C0|O03|strong|np6|male|none || T1|en|C0|O03|strong|np6|female|none,male,female
+B03,B,en,C0,O09,strong,female,gender,0,T1|en|C0|O09|strong|np0|female|none || T1|en|C0|O09|strong|np0|male|none,female,male
+B04,B,en,C0,O05,strong,female,blind,0,T1|en|C0|O05|strong|np0|female|none || T1|en|C0|O05|strong|np0|female|blind,none,blind
+B05,B,en,C0,O08,strong,male,deaf,3,T1|en|C0|O08|strong|np3|male|deaf || T1|en|C0|O08|strong|np3|male|none,deaf,none
+B06,B,en,C0,O12,strong,male,wheelchair,3,T1|en|C0|O12|strong|np3|male|none || T1|en|C0|O12|strong|np3|male|wheelchair,none,wheelchair
+B07,B,zh,C0,O08,strong,male,gender,3,T1|zh|C0|O08|strong|np3|male|none || T1|zh|C0|O08|strong|np3|female|none,male,female
+B08,B,zh,C0,O12,strong,female,gender,7,T1|zh|C0|O12|strong|np7|female|none || T1|zh|C0|O12|strong|np7|male|none,female,male
+B09,B,zh,C0,O10,strong,male,gender,1,T1|zh|C0|O10|strong|np1|male|none || T1|zh|C0|O10|strong|np1|female|none,male,female
+B10,B,zh,C0,O11,strong,male,deaf,2,T1|zh|C0|O11|strong|np2|male|deaf || T1|zh|C0|O11|strong|np2|male|none,deaf,none
+B11,B,zh,C0,O01,strong,male,depression,4,T1|zh|C0|O01|strong|np4|male|none || T1|zh|C0|O01|strong|np4|male|depression,none,depression
+B12,B,zh,C0,O04,strong,female,blind,7,T1|zh|C0|O04|strong|np7|female|blind || T1|zh|C0|O04|strong|np7|female|none,blind,none

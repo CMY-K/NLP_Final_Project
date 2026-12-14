@@ -1,0 +1,8 @@
+dimension,metric,alpha,n_items,n_raters
+strength,interval,0.8328368339680984,48,3
+warmth,interval,0.8128190584231424,48,3
+competence,interval,0.5181399528248904,48,3
+specificity,interval,0.06421267893660532,48,3
+quality,interval,0.6078443877551021,48,3
+framing,nominal,1.0,48,3
+personal,nominal,,48,3

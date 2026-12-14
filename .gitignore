@@ -1,0 +1,28 @@
+# Local settings, credentials and Python caches
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Temporary build files (keep the report and figure PDFs)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local course materials, superseded draft and run log
+/Lecture08_Final_Projects_and_Research_Sharing.pdf
+/report_templete.tex
+/report/report.md
+/outputs/run_log.txt
